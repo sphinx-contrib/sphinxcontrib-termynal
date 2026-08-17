@@ -8,6 +8,7 @@ documentation/test workflows.
 
     We only coded a html output for this role.
 """
+
 from __future__ import annotations
 
 from typing import List, Tuple

@@ -1,4 +1,5 @@
 """Test sphinxcontrib.termynal extension."""
+
 import pytest
 from bs4 import BeautifulSoup, formatter
 
