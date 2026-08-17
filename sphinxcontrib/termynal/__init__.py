@@ -2,6 +2,7 @@
 
 This is where the extension is loaded and the sphinx builder is extended.
 """
+
 from __future__ import annotations
 
 from typing import Any, Dict
